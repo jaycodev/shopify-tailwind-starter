@@ -4,6 +4,12 @@ README.md
 docs/*
 jsconfig.json
 tsconfig.json
+pnpm-workspace.yaml
+commitlint.config.ts
+mise.toml
+AGENTS.md
+CLAUDE.md
+.husky/*
 node_modules/*
 src/*
 .prettierrc

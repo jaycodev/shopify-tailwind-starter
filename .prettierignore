@@ -31,3 +31,5 @@ sections/*.json
 sections/**/*.json
 locales/*.json
 locales/**/*.json
+
+.shopify/
