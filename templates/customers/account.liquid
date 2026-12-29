@@ -27,7 +27,10 @@
                 {%- for order in customer.orders -%}
                   <tr class='border-b border-border'>
                     <td class='py-3'>
-                      <a href='{{ order.customer_url }}' class='text-fg underline underline-offset-4'>
+                      <a
+                        href='{{ order.customer_url }}'
+                        class='text-fg underline underline-offset-4'
+                      >
                         {{ order.name }}
                       </a>
                     </td>

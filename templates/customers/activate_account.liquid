@@ -26,7 +26,13 @@
       {%- assign submit_label = 'customer.activate_account.submit' | t -%}
       {%- assign cancel_label = 'customer.activate_account.cancel' | t -%}
       {% render 'button', label: submit_label, type: 'submit', full: true %}
-      {% render 'button', label: cancel_label, type: 'submit', variant: 'outline', full: true, attr: 'name="decline"' %}
+      {% render 'button',
+        label: cancel_label,
+        type: 'submit',
+        variant: 'outline',
+        full: true,
+        attr: 'name="decline"'
+      %}
     {%- endform -%}
   </div>
 </div>

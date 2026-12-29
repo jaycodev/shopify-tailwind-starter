@@ -1,6 +1,8 @@
 <div class='page section-spacing'>
   {%- if section.settings.heading != blank -%}
-    <h2 class='mb-8 text-center text-2xl font-semibold md:text-3xl'>{{ section.settings.heading }}</h2>
+    <h2 class='mb-8 text-center text-2xl font-semibold md:text-3xl'>
+      {{ section.settings.heading }}
+    </h2>
   {%- endif -%}
 
   <div class='grid gap-8 grid-cols-1 md:grid-cols-3'>
@@ -10,7 +12,10 @@
         {{ block.shopify_attributes }}
       >
         {%- if block.settings.image != blank -%}
-          {%- assign column_alt = block.settings.image.alt | default: block.settings.heading | escape -%}
+          {%- assign column_alt = block.settings.image.alt
+            | default: block.settings.heading
+            | escape
+          -%}
           <div class='aspect-[4/3] w-full overflow-hidden rounded-media bg-surface'>
             {{
               block.settings.image

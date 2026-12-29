@@ -9,7 +9,11 @@
 {% enddoc %}
 
 {%- if paginate.pages > 1 -%}
-  <nav class='mt-10 flex justify-center' role='navigation' aria-label='{{ 'general.pagination.label' | t }}'>
+  <nav
+    class='mt-10 flex justify-center'
+    role='navigation'
+    aria-label='{{ 'general.pagination.label' | t }}'
+  >
     <ol class='flex items-center gap-1'>
       {%- if paginate.previous -%}
         <li>

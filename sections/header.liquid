@@ -103,18 +103,30 @@
           endif
         -%}
         <span
-          x-data='{
-            get hasItems() {
-              return $store.cart.cart
-                ? $store.cart.cart.item_count > 0
-                : {{ cart_has_items | json }}
+          x-data='
+            {
+              get hasItems() {
+                return $store.cart.cart
+                  ? $store.cart.cart.item_count > 0
+                  : {{ cart_has_items | json }}
+              }
             }
-          }'
+          '
         >
-          <span x-show='!hasItems' {% if cart_has_items %}x-cloak{% endif %}>
+          <span
+            x-show='!hasItems'
+            {% if cart_has_items %}
+              x-cloak
+            {% endif %}
+          >
             {% render 'icon', icon: 'cart-empty', class: 'size-11' %}
           </span>
-          <span x-show='hasItems' {% unless cart_has_items %}x-cloak{% endunless %}>
+          <span
+            x-show='hasItems'
+            {% unless cart_has_items %}
+              x-cloak
+            {% endunless %}
+          >
             {% render 'icon', icon: 'cart', class: 'size-11' %}
           </span>
 
@@ -136,7 +148,6 @@
     {% render 'predictive-search' %}
     <script src='{{ 'predictive-search.js' | asset_url }}' defer='defer'></script>
   {%- endif -%}
-
 </div>
 
 {% stylesheet %}
@@ -183,9 +194,7 @@
     }
   ],
   "enabled_on": {
-    "groups": [
-      "header"
-    ]
+    "groups": ["header"]
   }
 }
 {% endschema %}

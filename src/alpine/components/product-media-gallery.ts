@@ -48,8 +48,7 @@ const show = (container: HTMLElement | null | undefined, html: string | null) =>
   if (iframe) fill(iframe)
 
   const deferred = container.querySelector('deferred-media') as
-    | (HTMLElement & { loadContent?: () => void })
-    | null
+    (HTMLElement & { loadContent?: () => void }) | null
   deferred?.loadContent?.()
 
   container.classList.remove('hidden')

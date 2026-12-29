@@ -3,7 +3,6 @@
   # `collections[…]` on it returns an empty drop.
   assign featured_collection = section.settings.collection
   assign products_to_show = section.settings.products_to_show
-
 -%}
 
 <div class='page section-spacing'>
@@ -17,7 +16,9 @@
       {%- endif -%}
     </div>
 
-    {%- if section.settings.show_view_all and featured_collection.all_products_count > products_to_show -%}
+    {%- if section.settings.show_view_all
+      and featured_collection.all_products_count > products_to_show
+    -%}
       {%- assign view_all_label = 'sections.featured_collection.view_all' | t -%}
       {% render 'button',
         label: view_all_label,

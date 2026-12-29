@@ -41,7 +41,10 @@
           </h3>
           {%- if block_collection.title != blank -%}
             <p class='text-xs text-fg-subtle'>
-              {{ 'products.facets.product_count_simple' | t: count: block_collection.all_products_count }}
+              {{
+                'products.facets.product_count_simple'
+                | t: count: block_collection.all_products_count
+              }}
             </p>
           {%- endif -%}
         </a>

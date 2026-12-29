@@ -187,8 +187,7 @@ if (!customElements.get('gallery-zoom')) {
         iframe.style.height = '100%'
       }
       const deferred = this.videoContainer.querySelector('deferred-media') as
-        | (HTMLElement & { loadContent?: () => void })
-        | null
+        (HTMLElement & { loadContent?: () => void }) | null
       deferred?.loadContent?.()
 
       this.videoContainer.classList.remove('hidden')

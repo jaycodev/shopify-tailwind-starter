@@ -105,7 +105,10 @@
                 {%- if cart.taxes_included or shop.shipping_policy.body != blank -%}
                   <p class='mt-1 text-xs text-fg-subtle'>
                     {%- if shop.shipping_policy.body != blank -%}
-                      {{ 'products.product.shipping_policy_html' | t: link: shop.shipping_policy.url }}
+                      {{
+                        'products.product.shipping_policy_html'
+                        | t: link: shop.shipping_policy.url
+                      }}
                     {%- endif -%}
                   </p>
                 {%- endif -%}
@@ -264,7 +267,10 @@
 
             {%- when 'description' -%}
               {%- if product.description != blank -%}
-                <div class='rte mt-6 text-start text-sm md:text-base' {{ block.shopify_attributes }}>
+                <div
+                  class='rte mt-6 text-start text-sm md:text-base'
+                  {{ block.shopify_attributes }}
+                >
                   {{ product.description }}
                 </div>
               {%- endif -%}

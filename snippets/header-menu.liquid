@@ -39,8 +39,10 @@
     >
       <a
         href='{{ link.url }}'
-        class='flex items-center gap-1.5 px-3 py-2 text-sm text-fg no-underline decoration-1 underline-offset-4 hover:underline
-          {%- if is_active %} underline decoration-1{% endif %}'
+        class='
+          flex items-center gap-1.5 px-3 py-2 text-sm text-fg no-underline decoration-1 underline-offset-4 hover:underline
+          {%- if is_active %} underline decoration-1{% endif %}
+        '
         {% if has_children %}
           :aria-expanded="hoveredItem === '{{ link_handle }}' ? 'true' : 'false'"
         {% endif %}

@@ -7,7 +7,11 @@
       <link rel='icon' href='{{ settings.favicon | image_url: width: 32, height: 32 }}'>
     {%- endif -%}
 
-    <title>{{ 'gift_cards.issued.subtext' | t }} · {{ shop.name }}</title>
+    <title>
+      {{ 'gift_cards.issued.subtext' | t }}
+      ·
+      {{ shop.name }}
+    </title>
 
     {{ content_for_header }}
 
@@ -50,7 +54,11 @@
         </p>
 
         {%- assign shop_label = 'gift_cards.issued.shop_link' | t -%}
-        {% render 'button', label: shop_label, href: routes.all_products_collection_url, full: true %}
+        {% render 'button',
+          label: shop_label,
+          href: routes.all_products_collection_url,
+          full: true
+        %}
       </div>
 
       <p class='text-xs text-fg-subtle'>{{ 'gift_cards.issued.how_to_use_gift_card' | t }}</p>

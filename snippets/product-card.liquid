@@ -96,7 +96,10 @@
           }}
         {%- endif -%}
       {%- else -%}
-        {{ 'product-1' | placeholder_svg_tag: 'absolute inset-0 size-full object-cover opacity-40' }}
+        {{
+          'product-1'
+          | placeholder_svg_tag: 'absolute inset-0 size-full object-cover opacity-40'
+        }}
       {%- endif -%}
     </a>
 
@@ -137,12 +140,7 @@
           %}
         {%- else -%}
           {%- assign choose_label = 'products.product.choose_options' | t -%}
-          {% render 'button',
-            label: choose_label,
-            href: product.url,
-            size: 'sm',
-            full: true
-          %}
+          {% render 'button', label: choose_label, href: product.url, size: 'sm', full: true %}
         {%- endif -%}
       </div>
     {%- endif -%}

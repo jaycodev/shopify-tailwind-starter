@@ -1,4 +1,5 @@
-export const getLocale = (): string => window.theme?.moneyLocale || document.documentElement.lang || 'en'
+export const getLocale = (): string =>
+  window.theme?.moneyLocale || document.documentElement.lang || 'en'
 
 export const formatAmount = (amount: number, options: Intl.NumberFormatOptions = {}): string => {
   return new Intl.NumberFormat(getLocale(), {

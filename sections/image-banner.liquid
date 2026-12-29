@@ -1,7 +1,9 @@
-
 <div class='banner-media relative flex min-h-112 items-center justify-center overflow-hidden md:min-h-136'>
   {%- if section.settings.image != blank -%}
-    {%- assign banner_alt = section.settings.image.alt | default: section.settings.heading | escape -%}
+    {%- assign banner_alt = section.settings.image.alt
+      | default: section.settings.heading
+      | escape
+    -%}
     {{
       section.settings.image
       | image_url: width: 3000
@@ -25,7 +27,10 @@
       {%- for block in section.blocks -%}
         {%- case block.type -%}
           {%- when 'heading' -%}
-            <h2 class='text-3xl font-semibold text-bg md:text-4xl lg:text-5xl' {{ block.shopify_attributes }}>
+            <h2
+              class='text-3xl font-semibold text-bg md:text-4xl lg:text-5xl'
+              {{ block.shopify_attributes }}
+            >
               {{ block.settings.heading }}
             </h2>
           {%- when 'text' -%}
@@ -70,7 +75,6 @@
     inset: 0;
     height: 100vh;
   }
-
 {% endstylesheet %}
 
 {% schema %}

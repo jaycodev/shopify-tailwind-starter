@@ -5,7 +5,10 @@
         {%- when 'featured_image' -%}
           {%- if article.image -%}
             {%- assign article_alt = article.image.alt | default: article.title | escape -%}
-            <div class='mb-6 overflow-hidden rounded-media bg-surface' {{ block.shopify_attributes }}>
+            <div
+              class='mb-6 overflow-hidden rounded-media bg-surface'
+              {{ block.shopify_attributes }}
+            >
               {{
                 article.image
                 | image_url: width: 2000
@@ -123,7 +126,9 @@
       "type": "title",
       "name": "Title",
       "limit": 1,
-      "settings": [{ "type": "checkbox", "id": "show_author", "default": false, "label": "Show author" }]
+      "settings": [
+        { "type": "checkbox", "id": "show_author", "default": false, "label": "Show author" }
+      ]
     },
     { "type": "content", "name": "Content", "limit": 1 },
     {
@@ -134,11 +139,7 @@
     }
   ],
   "default": {
-    "blocks": [
-      { "type": "featured_image" },
-      { "type": "title" },
-      { "type": "content" }
-    ]
+    "blocks": [{ "type": "featured_image" }, { "type": "title" }, { "type": "content" }]
   }
 }
 {% endschema %}

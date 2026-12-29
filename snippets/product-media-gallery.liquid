@@ -131,7 +131,7 @@
             class='size-16 shrink-0 cursor-pointer overflow-hidden rounded-media border transition-colors md:size-20'
             :class="active === {{ forloop.index0 }} ? 'border-fg' : 'border-border'"
             @click='selectMedia({{ forloop.index0 }})'
-            :aria-current="active === {{ forloop.index0 }}"
+            :aria-current='active === {{ forloop.index0 }}'
             aria-label='{{ thumb_alt }}'
           >
             {{
