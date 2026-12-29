@@ -39,7 +39,7 @@ pnpm dev
 | `pnpm dev` / `build` | Theme watchers / Production build |
 | `pnpm typecheck` | Validate TypeScript (`tsc --noEmit`) |
 | `pnpm shopify theme check` | Validate Liquid syntax and configuration |
-| `pnpm format` | Prettier code formatting |
+| `pnpm format` / `format:check` | Prettier code formatting |
 
 ## Docs
 

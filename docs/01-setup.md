@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Node 20+
+- Node 24+
 - pnpm (this repo's `node_modules` was created with pnpm 11 — see the warning below)
 - Shopify CLI, already a dev dependency
 
